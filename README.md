@@ -31,7 +31,7 @@ From my list, i only know these browser that include dev tool and extension:
   - Unzip your extension file
   
   - Then Click on `'Load unpacked'` Select your Unziped extension folder
-  - And And login your roblox account to (roblox.com)[https://roblox.com]
+  - And And login your roblox account to [roblox.com](https://roblox.com)
    
    Now You should have subplace tabs in your roblox
 
