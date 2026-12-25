@@ -35,4 +35,4 @@ From my list, i only know these browser that include dev tool and extension:
    
    Now You should have subplace tabs in your roblox
 
-** But sadly i dont know how to do this on iFone or iPed**
+**But sadly i dont know how to do this on iFone or iPed**
